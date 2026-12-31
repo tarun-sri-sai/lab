@@ -1,2 +1,2 @@
-model-usage.csv
-token_economics.svg
+# ignore inputs/outputs
+/data

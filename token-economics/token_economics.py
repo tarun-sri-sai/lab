@@ -349,13 +349,13 @@ def main():
     parser.add_argument(
         "csv",
         help="Path to token economics CSV",
-        default="model-usage.csv"
+        default=(Path("data") / "model-usage.csv"),
     )
 
     parser.add_argument(
         "-o",
         "--output",
-        default="token_economics.svg",
+        default=(Path("data") / "token_economics.svg"),
         help="Output dashboard SVG",
     )
 
