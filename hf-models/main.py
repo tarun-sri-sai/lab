@@ -1,6 +1,6 @@
 from argparse import ArgumentParser
-from hf.models import update_models
-from hf.mcp import cmd_mcp
+from lib.hf.models import update_models
+from lib.hf.mcp import cmd_mcp
 
 
 def main() -> None:
