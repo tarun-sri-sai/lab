@@ -1,0 +1,5 @@
+# ignore python virtualenv
+.venv
+
+# ignore python bytecode files
+*.pyc
