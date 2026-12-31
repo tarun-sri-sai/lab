@@ -347,7 +347,8 @@ def main():
     )
 
     parser.add_argument(
-        "csv",
+        "-f",
+        "--file",
         help="Path to token economics CSV",
         default=(Path("data") / "model-usage.csv"),
     )
@@ -361,7 +362,7 @@ def main():
 
     args = parser.parse_args()
 
-    df = load_data(args.csv)
+    df = load_data(args.file)
     df = calculate_metrics(df)
 
     create_dashboard(
